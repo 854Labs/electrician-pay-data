@@ -93,6 +93,12 @@ print(levels[["level", "median_hourly", "p25_hourly", "p75_hourly", "posts"]])
 
 ---
 
+## Scope & Good to Know
+
+- All pay figures are base hourly rates offered in live job ads before overtime, per diem, bonuses, and benefits.
+- **Largely non-union market:** Union status is not recorded on job ads. Read the figures as largely non-union pay, not IBEW scale.
+- Each employer counts at most 3 times per career level per state, and non-electrical trades are excluded from the electrician pay ladder.
+
 ## Methodology & Scope
 
 - **What this measures:** Hourly wages **offered in live job advertisements** on [Best Electrician Jobs](https://www.bestelectricianjobs.com) (before overtime, per diem, bonuses, or benefits) — not worker take-home earnings.
