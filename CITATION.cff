@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Electrician Pay Report — US Electrician Job Ad Wages"
+version: "2026.11"
+date-released: "2026-11-29"
+doi: "10.5281/zenodo.25202652"
+url: "https://www.bestelectricianjobs.com/research/electrician-pay-report"
+repository-code: "https://github.com/854Labs/electrician-pay-data"
+license: CC-BY-4.0
+authors:
+  - family-names: "Gordon"
+    given-names: "Will"
+    affiliation: "Best Electrician Jobs"
+    email: "media@bestelectricianjobs.com"
+keywords:
+  - electrician pay
+  - journeyman electrician salary
+  - skilled trades
+  - labor market
+  - pay transparency
+  - data center construction

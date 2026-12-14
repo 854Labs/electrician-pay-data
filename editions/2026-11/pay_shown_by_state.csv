@@ -1,0 +1,31 @@
+state,state_name,ads,ads_showing_pay,share_pct
+US,United States,8586,4392,51.15
+CO,Colorado,247,211,85.43
+MN,Minnesota,134,111,82.84
+NY,New York,196,156,79.59
+CA,California,555,431,77.66
+WA,Washington,149,113,75.84
+MA,Massachusetts,107,78,72.9
+IL,Illinois,212,153,72.17
+MD,Maryland,153,108,70.59
+VA,Virginia,367,243,66.21
+IN,Indiana,191,98,51.31
+MI,Michigan,237,116,48.95
+WI,Wisconsin,181,88,48.62
+OH,Ohio,338,164,48.52
+PA,Pennsylvania,293,140,47.78
+NC,North Carolina,324,152,46.91
+GA,Georgia,315,141,44.76
+AZ,Arizona,232,97,41.81
+FL,Florida,345,140,40.58
+IA,Iowa,147,59,40.14
+OK,Oklahoma,125,50,40
+MO,Missouri,138,55,39.86
+TN,Tennessee,173,68,39.31
+SC,South Carolina,196,76,38.78
+UT,Utah,127,49,38.58
+AL,Alabama,139,49,35.25
+LA,Louisiana,154,54,35.06
+TX,Texas,1233,423,34.31
+KY,Kentucky,105,34,32.38
+MS,Mississippi,107,31,28.97

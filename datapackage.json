@@ -1,0 +1,245 @@
+{
+  "profile": "tabular-data-package",
+  "name": "best-electrician-jobs-pay-report-2026-11",
+  "title": "Electrician Pay Report: November 2026",
+  "version": "2026.11",
+  "homepage": "https://www.bestelectricianjobs.com/research/electrician-pay-report/2026-11",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Will Gordon",
+      "organization": "Best Electrician Jobs",
+      "email": "media@bestelectricianjobs.com",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "levels",
+      "path": "levels.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hourly pay summary by career rung (Apprentice, Electrician no level named, Journeyman, Foreman, Master).",
+      "schema": {
+        "fields": [
+          {
+            "name": "level"
+          },
+          {
+            "name": "posts"
+          },
+          {
+            "name": "employers"
+          },
+          {
+            "name": "p25_hourly"
+          },
+          {
+            "name": "median_hourly"
+          },
+          {
+            "name": "p75_hourly"
+          }
+        ]
+      }
+    },
+    {
+      "name": "states",
+      "path": "states.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hourly pay by US state and career rung (includes in_state_ranking flag for states with 20+ electrician ads).",
+      "schema": {
+        "fields": [
+          {
+            "name": "state"
+          },
+          {
+            "name": "state_name"
+          },
+          {
+            "name": "level"
+          },
+          {
+            "name": "posts"
+          },
+          {
+            "name": "employers"
+          },
+          {
+            "name": "p25_hourly"
+          },
+          {
+            "name": "median_hourly"
+          },
+          {
+            "name": "p75_hourly"
+          },
+          {
+            "name": "in_state_ranking"
+          }
+        ]
+      }
+    },
+    {
+      "name": "pay_shown_by_state",
+      "path": "pay_shown_by_state.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Share of distinct electrical-trade job ads disclosing pay (hourly or salary), nationally and for states with 100+ ads.",
+      "schema": {
+        "fields": [
+          {
+            "name": "state"
+          },
+          {
+            "name": "state_name"
+          },
+          {
+            "name": "ads"
+          },
+          {
+            "name": "ads_showing_pay"
+          },
+          {
+            "name": "share_pct"
+          }
+        ]
+      }
+    },
+    {
+      "name": "trades",
+      "path": "trades.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Hourly pay by electrical trade specialty (all levels included, minimum 10 ads from 5+ employers).",
+      "schema": {
+        "fields": [
+          {
+            "name": "trade"
+          },
+          {
+            "name": "posts"
+          },
+          {
+            "name": "employers"
+          },
+          {
+            "name": "p25_hourly"
+          },
+          {
+            "name": "median_hourly"
+          },
+          {
+            "name": "p75_hourly"
+          }
+        ]
+      }
+    },
+    {
+      "name": "per_diem_and_travel",
+      "path": "per_diem_and_travel.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Share of distinct trade job ads offering per diem or describing away-from-home travel, by trade.",
+      "schema": {
+        "fields": [
+          {
+            "name": "trade"
+          },
+          {
+            "name": "ads"
+          },
+          {
+            "name": "ads_offering_per_diem"
+          },
+          {
+            "name": "per_diem_pct"
+          },
+          {
+            "name": "ads_with_description"
+          },
+          {
+            "name": "ads_mentioning_travel"
+          },
+          {
+            "name": "travel_pct"
+          }
+        ]
+      }
+    },
+    {
+      "name": "requirements",
+      "path": "requirements.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Share of electrician job ads (journeyman and no-level-named) mentioning key licenses, certifications, and skills.",
+      "schema": {
+        "fields": [
+          {
+            "name": "requirement"
+          },
+          {
+            "name": "electrician_ads_mentioning"
+          },
+          {
+            "name": "electrician_ads_with_description"
+          },
+          {
+            "name": "share_pct"
+          }
+        ]
+      }
+    },
+    {
+      "name": "job_ads",
+      "path": "job_ads.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Row-level dataset of every verified job ad on the hourly pay ladder (title, employer, city, state, level, hourly min/max/midpoint, pay source, date posted, canonical URL).",
+      "schema": {
+        "fields": [
+          {
+            "name": "title"
+          },
+          {
+            "name": "employer"
+          },
+          {
+            "name": "city"
+          },
+          {
+            "name": "state"
+          },
+          {
+            "name": "level"
+          },
+          {
+            "name": "pay_min_hourly"
+          },
+          {
+            "name": "pay_max_hourly"
+          },
+          {
+            "name": "pay_midpoint_hourly"
+          },
+          {
+            "name": "pay_from"
+          },
+          {
+            "name": "date_posted"
+          },
+          {
+            "name": "url"
+          }
+        ]
+      }
+    }
+  ]
+}
