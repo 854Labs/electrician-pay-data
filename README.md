@@ -9,6 +9,7 @@ Monthly open dataset measuring **hourly pay offered in live US electrician and e
 - **Interactive Report & Methodology (Primary Source):** [bestelectricianjobs.com/research/electrician-pay-report](https://www.bestelectricianjobs.com/research/electrician-pay-report)
 - **Permanent Academic Archive (Zenodo Concept DOI):** [10.5281/zenodo.25202652](https://doi.org/10.5281/zenodo.25202652)
 - **Kaggle Mirror:** [kaggle.com/datasets/bestelectricianjobs/electrician-pay-report](https://www.kaggle.com/datasets/bestelectricianjobs/electrician-pay-report)
+- **Hugging Face Dataset:** [BestElectricianJobs/electrician-pay-report](https://huggingface.co/datasets/BestElectricianJobs/electrician-pay-report)
 - **Press & Custom Data Cuts:** [media@bestelectricianjobs.com](mailto:media@bestelectricianjobs.com) (journalists can request 48-hour advance access on the report page)
 
 ![Median hourly pay in US electrician job ads by state, November 2026](latest/charts/state-pay-map.png)
